@@ -1,0 +1,7 @@
+numpy==1.26.4
+pandas==2.0.3
+matplotlib==3.7.2
+pillow==10.0.1
+
+# Only needed by the drawing pad at the end of mnist_numpy.py (Windows only)
+pywin32; sys_platform == "win32"
