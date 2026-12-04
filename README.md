@@ -1,6 +1,8 @@
-# MLP from scratch
+# MNIST MLP in NumPy
 
 Small neural network for MNIST written with NumPy only, no ML library. Forward pass, backprop and gradient descent are done by hand.
+
+This was an experiment I did during my [TM](https://github.com/Microcebe/TM) (Travail de Maturité).
 
 Network: 784 inputs -> 10 hidden (ReLU) -> 10 outputs (softmax).
 
